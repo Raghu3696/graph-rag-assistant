@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-gray-950 text-gray-100 antialiased; }
+  ::-webkit-scrollbar { @apply w-1.5; }
+  ::-webkit-scrollbar-track { @apply bg-gray-900; }
+  ::-webkit-scrollbar-thumb { @apply bg-gray-700 rounded-full; }
+}
+
+@layer components {
+  .card        { @apply bg-gray-900 border border-gray-800 rounded-xl; }
+  .btn-primary { @apply bg-brand-500 hover:bg-brand-600 text-white font-medium px-4 py-2 rounded-lg transition-all disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-ghost   { @apply bg-gray-800 hover:bg-gray-700 text-gray-300 font-medium px-4 py-2 rounded-lg transition-all; }
+  .input-field { @apply bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 placeholder-gray-500 text-gray-100 transition-all; }
+  .tag         { @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium; }
+}
+
+/* Markdown content */
+.prose-dark h1,.prose-dark h2,.prose-dark h3 { @apply text-gray-100 font-semibold mt-4 mb-2; }
+.prose-dark p  { @apply text-gray-300 mb-3 leading-relaxed; }
+.prose-dark ul,.prose-dark ol { @apply text-gray-300 ml-4 mb-3 space-y-1; }
+.prose-dark li { list-style: disc; }
+.prose-dark code { @apply bg-gray-800 text-brand-300 px-1 py-0.5 rounded text-sm font-mono; }
+.prose-dark pre  { @apply bg-gray-800 rounded-lg p-4 overflow-x-auto mb-3; }
+.prose-dark pre code { @apply bg-transparent p-0 text-gray-200; }
+.prose-dark strong { @apply text-gray-100 font-semibold; }
+.prose-dark blockquote { @apply border-l-4 border-brand-500 pl-4 text-gray-400 italic; }
