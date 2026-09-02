@@ -1,4 +1,4 @@
-# 🧠 RAG Knowledge Graph Assistant
+#  RAG Knowledge Graph Assistant
 
 A production-ready, multi-agent AI system combining **Retrieval-Augmented Generation (RAG)** with **Knowledge Graphs** for intelligent document analysis and question answering.
 
@@ -10,7 +10,7 @@ A production-ready, multi-agent AI system combining **Retrieval-Augmented Genera
 
 ---
 
-## 📐 Architecture
+##  Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -34,32 +34,32 @@ A production-ready, multi-agent AI system combining **Retrieval-Augmented Genera
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 📄 **Document Ingestion** — Upload PDF, TXT, Markdown, DOCX
-- 🔍 **Hybrid Search** — Vector similarity + knowledge graph traversal
-- 🕸️ **Knowledge Graph** — LLM-powered entity & relation extraction into Neo4j
-- 🤖 **Multi-Agent Pipeline** — Retriever → Reasoner → Generator via LangGraph
-- 💬 **Streaming Chat** — Real-time SSE token streaming
-- 📊 **Graph Visualizer** — Interactive knowledge graph explorer
-- 🌐 **5 Use-Case Modes** — Enterprise, Cloud, Incident, Policy, Research
-- 🐳 **Docker-First** — One command to run everything
+-  **Document Ingestion** — Upload PDF, TXT, Markdown, DOCX
+-  **Hybrid Search** — Vector similarity + knowledge graph traversal
+-  **Knowledge Graph** — LLM-powered entity & relation extraction into Neo4j
+-  **Multi-Agent Pipeline** — Retriever → Reasoner → Generator via LangGraph
+-  **Streaming Chat** — Real-time SSE token streaming
+-  **Graph Visualizer** — Interactive knowledge graph explorer
+-  **5 Use-Case Modes** — Enterprise, Cloud, Incident, Policy, Research
+-  **Docker-First** — One command to run everything
 
 ---
 
-## 🌍 Use Cases
+##  Use Cases
 
 | Mode | Input | Output |
 |------|-------|--------|
-| 🏢 Enterprise Knowledge | Internal docs, policies | Structured Q&A |
-| ☁️ Cloud Advisor | AWS/GCP/Azure docs | Architecture + cost recommendations |
-| 🛡️ Incident Analyzer | Logs, runbooks | Root cause + postmortem |
-| ⚖️ Policy Analyzer | Regulations, compliance | Contradictions & gaps |
-| 🧬 Research Synthesizer | Academic papers | Methodology comparison |
+|  Enterprise Knowledge | Internal docs, policies | Structured Q&A |
+|  Cloud Advisor | AWS/GCP/Azure docs | Architecture + cost recommendations |
+|  Incident Analyzer | Logs, runbooks | Root cause + postmortem |
+|  Policy Analyzer | Regulations, compliance | Contradictions & gaps |
+|  Research Synthesizer | Academic papers | Methodology comparison |
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -74,7 +74,7 @@ A production-ready, multi-agent AI system combining **Retrieval-Augmented Genera
 
 ---
 
-## 📦 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Python 3.11+, Node.js 18+, Docker & Docker Compose
@@ -129,7 +129,7 @@ python scripts/ingest_sample_data.py
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 rag-kg-assistant/
@@ -188,7 +188,7 @@ rag-kg-assistant/
 
 ---
 
-## 🔌 API Reference
+##  API Reference
 
 ### Query
 ```http
@@ -219,7 +219,7 @@ Full docs at `http://localhost:8000/docs`
 
 ---
 
-## ⚙️ Environment Variables
+##  Environment Variables
 
 | Variable | Description | Default |
 |----------|-------------|---------|
@@ -235,7 +235,7 @@ See `.env.example` for the full list.
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork → `git checkout -b feature/my-feature`
 2. Commit → `git commit -m 'Add my feature'`
@@ -244,6 +244,6 @@ See `.env.example` for the full list.
 
 ---
 
-## 📄 License
+##  License
 
 MIT — see [LICENSE](LICENSE)
